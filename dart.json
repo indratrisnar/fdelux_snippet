@@ -1,0 +1,561 @@
+{
+  "Regular Test": {
+    "prefix": "aaatest",
+    "body": [
+      "test(",
+      "  '$0',",
+      "  () async {",
+      "    // arrange",
+      "",
+      "    // act",
+      "",
+      "    // assert",
+      "  },",
+      ");"
+    ]
+  },
+  "Widget Test": {
+    "prefix": "aaatwidget",
+    "body": [
+      "testWidgets(",
+      "  '$0',",
+      "   (tester) async {",
+      "   // arrange",
+      "",
+      "   // act",
+      "",
+      "   // assert",
+      "   },",
+      ");"
+    ]
+  },
+  "FDelux: Lorem Ipsum": {
+    "prefix": "fdelux_lorem_ipsum",
+    "body": "\"Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.\""
+  },
+  "FDelux: Text Primary": {
+    "prefix": "fdelux_text_primary",
+    "body": [
+      "Text(",
+      "  $0,",
+      "  style: TextStyle(",
+      "    fontWeight: FontWeight.w500,",
+      "    fontSize: 18,",
+      "    color: AppColors.textPrimary,",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Text Secondary": {
+    "prefix": "fdelux_text_secondary",
+    "body": [
+      "Text(",
+      "  $0,",
+      "  style: TextStyle(",
+      "    fontWeight: FontWeight.w400,",
+      "    fontSize: 14,",
+      "    color: AppColors.textSecondary,",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Overflow": {
+    "prefix": "fdelux_overflow",
+    "body": [
+      "maxLines: 1,",
+      "overflow: TextOverflow.ellipsis,"
+    ]
+  },
+  "FDelux: Image Icon": {
+    "prefix": "fdelux_image_icon",
+    "body": [
+      "ImageIcon(",
+      "  AssetImage(AppAssets.icons.$0),",
+      "  size: 24,",
+      "  color: AppColors.textSecondary,",
+      ")"
+    ]
+  },
+  "FDelux: Icon": {
+    "prefix": "fdelux_icon",
+    "body": [
+      "Icon(",
+      "  Icons.$0,",
+      "  size: 24,",
+      "  color: AppColors.textSecondary,",
+      ")"
+    ]
+  },
+  "FDelux: Image Network": {
+    "prefix": "fdelux_image_network",
+    "body": [
+      "ExtendedImage.network(",
+      "  $0,",
+      "  fit: BoxFit.cover,",
+      "  borderRadius: BorderRadius.circular(16),",
+      "  loadStateChanged: (state) => switch (state.extendedImageLoadState) {",
+      "    LoadState.loading => const Center(",
+      "      child: CircularProgressIndicator(),",
+      "    ),",
+      "    LoadState.failed => const Center(",
+      "      child: Icon(",
+      "        Icons.broken_image_rounded,",
+      "        size: 24,",
+      "        color: AppColors.textSecondary,",
+      "      ),",
+      "    ),",
+      "    _ => null,",
+      "  },",
+      ")"
+    ]
+  },
+  "FDelux: Text Field": {
+    "prefix": "fdelux_text_field",
+    "body": [
+      "TextField(",
+      "  controller: $0,",
+      "  style: const TextStyle(fontSize: 16, color: AppColors.textPrimary),",
+      "  obscureText: obscureText,",
+      "  decoration: InputDecoration(",
+      "    prefixIcon: UnconstrainedBox(child: prefix),",
+      "    suffixIcon: UnconstrainedBox(child: suffix),",
+      "    fillColor: AppColors.inputBackground,",
+      "    filled: true,",
+      "    hintText: hint,",
+      "    hintStyle: const TextStyle(",
+      "      fontSize: 16,",
+      "      color: AppColors.textSecondary,",
+      "    ),",
+      "    border: OutlineInputBorder(",
+      "      borderSide: BorderSide.none,",
+      "      borderRadius: BorderRadius.circular(16),",
+      "    ),",
+      "    enabledBorder: OutlineInputBorder(",
+      "      borderSide: BorderSide.none,",
+      "      borderRadius: BorderRadius.circular(16),",
+      "    ),",
+      "    focusedBorder: OutlineInputBorder(",
+      "      borderSide: const BorderSide(color: AppColors.primary, width: 2),",
+      "      borderRadius: BorderRadius.circular(16),",
+      "    ),",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Column": {
+    "prefix": "fdelux_column",
+    "body": [
+      "Column(",
+      "  crossAxisAlignment: CrossAxisAlignment.start,",
+      "  children: [",
+      "    $0",
+      "  ],",
+      ")"
+    ]
+  },
+  "FDelux: Row": {
+    "prefix": "fdelux_row",
+    "body": [
+      "Row(",
+      "  children: [",
+      "    $0",
+      "  ],",
+      ")"
+    ]
+  },
+  "FDelux: Title Section": {
+    "prefix": "fdelux_title_section",
+    "body": [
+      "Row(",
+      "  mainAxisAlignment: MainAxisAlignment.spaceBetween,",
+      "  children: [",
+      "    Text(",
+      "      $0,",
+      "      style: TextStyle(",
+      "        fontWeight: FontWeight.w500,",
+      "        fontSize: 18,",
+      "        color: AppColors.textPrimary,",
+      "      ),",
+      "    ),",
+      "    Text(",
+      "      'See All',",
+      "      style: TextStyle(",
+      "        fontWeight: FontWeight.w400,",
+      "        fontSize: 14,",
+      "        color: AppColors.textSecondary,",
+      "      ),",
+      "    ),",
+      "  ],",
+      ")"
+    ]
+  },
+  "FDelux: ListView Vertical": {
+    "prefix": "fdelux_listview_vertical",
+    "body": [
+      "ListView.separated(",
+      "  itemCount: $0.length,",
+      "  physics: const BouncingScrollPhysics(),",
+      "  padding: const EdgeInsets.all(16),",
+      "  separatorBuilder: (context, index) => const Gap(16),",
+      "  itemBuilder: (context, index) {",
+      "    final item = $0[index];",
+      "    return ;",
+      "  },",
+      ")"
+    ]
+  },
+  "FDelux: ListView Horizontal": {
+    "prefix": "fdelux_listview_horizontal",
+    "body": [
+      "SizedBox(",
+      "  height: 300,",
+      "  child: ListView.separated(",
+      "    itemCount: $0.length,",
+      "    scrollDirection: Axis.horizontal,",
+      "    physics: const BouncingScrollPhysics(),",
+      "    padding: const EdgeInsets.symmetric(horizontal: 16),",
+      "    separatorBuilder: (context, index) => const Gap(16),",
+      "    itemBuilder: (context, index) {",
+      "      final item = $0[index];",
+      "      return ;",
+      "    },",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: GridView Vertical": {
+    "prefix": "fdelux_gridview_vertical",
+    "body": [
+      "GridView.builder(",
+      "  itemCount: $0.length,",
+      "  physics: const BouncingScrollPhysics(),",
+      "  padding: const EdgeInsets.all(16),",
+      "  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(",
+      "    crossAxisCount: 2,",
+      "    childAspectRatio: 1,",
+      "    crossAxisSpacing: 16,",
+      "    mainAxisSpacing: 16,",
+      "  ),",
+      "  itemBuilder: (context, index) {",
+      "    final item = $0[index];",
+      "    return;",
+      "  },",
+      ")"
+    ]
+  },
+  "FDelux: Wrap": {
+    "prefix": "fdelux_wrap",
+    "body": [
+      "Wrap(",
+      "  children: $0.map((e) {",
+      "    return Chip(",
+      "      label: Text(",
+      "        e,",
+      "        style: const TextStyle(",
+      "          fontWeight: FontWeight.w400,",
+      "          fontSize: 14,",
+      "          color: AppColors.textPrimary,",
+      "        ),",
+      "      ),",
+      "      shape: RoundedRectangleBorder(",
+      "        borderRadius: BorderRadius.circular(8),",
+      "        side: const BorderSide(color: AppColors.border),",
+      "      ),",
+      "      visualDensity: const VisualDensity(vertical: -4),",
+      "    );",
+      "  }).toList(),",
+      ")"
+    ]
+  },
+  "FDelux BLoC: Inherit Event Class": {
+    "prefix": "fdelux_bloc_event",
+    "body": [
+      "@immutable",
+      "sealed class $0Event extends Equatable {",
+      "  const PopularEvent();",
+      "",
+      "  @override",
+      "  List<Object?> get props => [];",
+      "}",
+      "",
+      "final class Fetch$0Event extends $0Event {",
+      "  const Fetch$0Event();",
+      "}"
+    ]
+  },
+  "FDelux BLoC: Inherit State Class": {
+    "prefix": "fdelux_bloc_state",
+    "body": [
+      "@immutable",
+      "sealed class $0State extends Equatable {",
+      "  const PopularState();",
+      "",
+      "  @override",
+      "  List<Object?> get props => [];",
+      "}",
+      "",
+      "final class $0Initial extends $0State {",
+      "  const $0Initial();",
+      "}",
+      "",
+      "final class $0Loading extends $0State {",
+      "  const $0Loading();",
+      "}",
+      "",
+      "final class $0Loaded extends $0State {",
+      "  final List<Model> list;",
+      "",
+      "  const $0Loaded({required this.list});",
+      "",
+      "  @override",
+      "  List<Object> get props => [list];",
+      "}",
+      "",
+      "final class $0Failed extends $0State {",
+      "  final Failure failure;",
+      "",
+      "  const $0Failed({required this.failure});",
+      "",
+      "  @override",
+      "  List<Object> get props => [failure];",
+      "}"
+    ]
+  },
+  "FDelux BLoC: Setup Fetch": {
+    "prefix": "fdelux_bloc_setup_fetch",
+    "body": [
+      "class $0Bloc",
+      "    extends Bloc<$0Event, $0State> {",
+      "  final RepositoryClass _repository;",
+      "",
+      "  $0Bloc({required RepositoryClass repositoryName})",
+      "    : _repository = repositoryName,",
+      "      super(const $0Initial()) {",
+      "    on<Fetch$0Event>(_fetch$0);",
+      "  }",
+      "",
+      "  Future<void> _fetch$0(",
+      "    Fetch$0Event event,",
+      "    Emitter<$0State> emit,",
+      "  ) async {",
+      "    emit(const $0Loading());",
+      "",
+      "    final result = await _repository.fetch$0();",
+      "    result.fold(",
+      "      (failure) {",
+      "        emit($0Failed(failure: failure));",
+      "      },",
+      "      (data) {",
+      "        emit($0Loaded(list: data));",
+      "      },",
+      "    );",
+      "  }",
+      "}"
+    ]
+  },
+  "FDelux BLoC: Builder State": {
+    "prefix": "fdelux_bloc_builder_state",
+    "body": [
+      "if (state is $0Loading) {",
+      "  return const Center(child: CircularProgressIndicator());",
+      "}",
+      "if (state is $0Failed) {",
+      "  return Center(",
+      "    child: Text(",
+      "      state.failure.message,",
+      "      style: TextStyle(",
+      "        fontWeight: FontWeight.w400,",
+      "        fontSize: 14,",
+      "        color: AppColors.textSecondary,",
+      "      ),",
+      "    ),",
+      "  );",
+      "}",
+      "if (state is $0Loaded) {",
+      "  final list = state.list;",
+      "  if (list.isEmpty) {",
+      "    return Center(",
+      "      child: Text(",
+      "        'No data yet',",
+      "        style: TextStyle(",
+      "          fontWeight: FontWeight.w400,",
+      "          fontSize: 14,",
+      "          color: AppColors.textSecondary,",
+      "        ),",
+      "      ),",
+      "    );",
+      "  }",
+      "  return;",
+      "}",
+      "return SizedBox.shrink();"
+    ]
+  },
+  "FDelux BLoC: listener state": {
+    "prefix": "fdelux_bloc_listener_state",
+    "body": [
+      "if (state is $0Failed) {",
+      "  return;",
+      "}",
+      "if (state is $0Success) {",
+      "  return;",
+      "}"
+    ]
+  },
+  "FDelux: Header": {
+    "prefix": "fdelux_header",
+    "body": [
+      "AppBar(",
+      "  centerTitle: true,",
+      "  title: Text(",
+      "    $0,",
+      "    style: const TextStyle(",
+      "      fontWeight: FontWeight.w500,",
+      "      fontSize: 18,",
+      "      color: AppColors.textPrimary,",
+      "    ),",
+      "  ),",
+      "  flexibleSpace: Row(",
+      "    mainAxisAlignment: MainAxisAlignment.spaceBetween,",
+      "    children: [",
+      "      IconButton(",
+      "        onPressed: () => context.pop(),",
+      "        icon: ImageIcon(",
+      "          AssetImage(AppAssets.icons.arrow.left),",
+      "          size: 24,",
+      "          color: AppColors.textPrimary,",
+      "        ),",
+      "      ),",
+      "      IconButton(",
+      "        onPressed: () {},",
+      "        icon: ImageIcon(",
+      "          AssetImage(AppAssets.icons.notification),",
+      "          size: 24,",
+      "          color: AppColors.textPrimary,",
+      "        ),",
+      "      ),",
+      "    ],",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Filled Button": {
+    "prefix": "fdelux_filled_button",
+    "body": [
+      "FilledButton(",
+      "  onPressed: () {},",
+      "  style: FilledButton.styleFrom(",
+      "    backgroundColor: AppColors.primary,",
+      "    foregroundColor: Colors.white,",
+      "    shape: RoundedRectangleBorder(",
+      "      borderRadius: BorderRadius.circular(16),",
+      "    ),",
+      "  ),",
+      "  child: Text(",
+      "    $0,",
+      "    style: TextStyle(",
+      "      fontWeight: FontWeight.w500,",
+      "      fontSize: 16,",
+      "    ),",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Outlined Button": {
+    "prefix": "fdelux_outlined_button",
+    "body": [
+      "OutlinedButton(",
+      "  onPressed: () {},      ",
+      "  style: OutlinedButton.styleFrom(",
+      "    backgroundColor: Colors.white,",
+      "    foregroundColor: AppColors.textPrimary,",
+      "    shape: RoundedRectangleBorder(",
+      "      borderRadius: BorderRadius.circular(16),",
+      "      side: BorderSide(",
+      "        color: AppColors.border,",
+      "        width: 1,",
+      "      ),",
+      "    ),",
+      "  ),",
+      "  child: Text(",
+      "    $0,",
+      "    style: TextStyle(",
+      "      fontWeight: FontWeight.w500,",
+      "      fontSize: 16,",
+      "    ),",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Icon Button": {
+    "prefix": "fdelux_icon_button",
+    "body": [
+      "IconButton(",
+      "  onPressed: () {},",
+      "  style: IconButton.styleFrom(",
+      "    fixedSize: Size.fromRadius(40),",
+      "    backgroundColor: Colors.transparent,",
+      "    foregroundColor: AppColors.textPrimary,",
+      "    shape: CircleBorder(",
+      "      side: BorderSide(",
+      "        color: AppColors.border,",
+      "      ),",
+      "    ),",
+      "  ),",
+      "  icon: ImageIcon(",
+      "    AssetImage(AppAssets.icons.$0),",
+      "    size: 24,",
+      "    color: AppColors.textPrimary,",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Input Validation String": {
+    "prefix": "fdelux_input_string_validation",
+    "body": [
+      "final $1 = _$1Controller.text.trim();",
+      "if ($1.isEmpty) {",
+      "  return;",
+      "}"
+    ]
+  },
+  "FDelux: Input Validation Double": {
+    "prefix": "fdelux_input_double_validation",
+    "body": [
+      "final $1 = double.tryParse(_$1Controller.text.trim());",
+      "if ($1 == null) {",
+      "  return;",
+      "}"
+    ]
+  },
+  "FDelux: Box Shadow": {
+    "prefix": "fdelux_box_shadow",
+    "body": [
+      "BoxShadow(",
+      "  offset: Offset($0),",
+      "  blurRadius: 12,",
+      "  spreadRadius: 0,",
+      "  color: Colors.grey.withValues(alpha: 0.5),",
+      ")"
+    ]
+  },
+  "FDelux: Box Gradient": {
+    "prefix": "fdelux_box_gradient",
+    "body": [
+      "DecoratedBox(",
+      "  decoration: BoxDecoration(",
+      "    borderRadius: BorderRadius.circular(16),",
+      "    gradient: LinearGradient(",
+      "      begin: Alignment.topCenter,",
+      "      end: Alignment.bottomCenter,",
+      "      stops: [0, 1],",
+      "      colors: [Colors.transparent, Colors.black.withValues(alpha: 0.6)],",
+      "    ),",
+      "  ),",
+      ")"
+    ]
+  },
+  "FDelux: Loading Circle": {
+    "prefix": "fdelux_loading",
+    "body": "const Center(child: CircularProgressIndicator())"
+  }
+}
